@@ -6,8 +6,8 @@ export default function Footer2() {
 					<div className="container position-relative z-1 border-top border-1 pb-2 pt-4">
 						<div className="text-center">
 							<a href="#about" className="d-flex main-logo align-items-center justify-content-center mb-3">
-								<img src="assets/imgs/home-page-2/template/favicon.svg" alt="Fahad.dev" />
-								<span className="fs-4 ms-2">Fahad.dev</span>
+								<img src="assets/imgs/home-page-2/template/favicon.svg" alt="FahadAshraf.dev" />
+								<span className="fs-4 ms-2">FahadAshraf.dev</span>
 							</a>
 							<div className="d-flex justify-content-center gap-3">
 								<a href="https://www.linkedin.com/in/m-fahad-ashraf" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
@@ -33,7 +33,7 @@ export default function Footer2() {
 								<a href="#contact" className="fs-6"> Contact </a>
 							</div>
 							<p className="fs-7 text-400 mb-3">
-								© {new Date().getFullYear()} Muhammad Fahad Ashraf — Islamabad, Pakistan
+								© {new Date().getFullYear()} Fahad Ashraf — Islamabad, Pakistan | Open to Remote
 							</p>
 						</div>
 					</div>

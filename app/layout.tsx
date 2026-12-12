@@ -27,9 +27,9 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Muhammad Fahad Ashraf — Senior Software Engineer & Backend Architect",
+    title: "Fahad Ashraf — Back-End Engineer (.NET Core, C#, SQL Server, Web API)",
     description:
-        "Portfolio of Muhammad Fahad Ashraf — Senior Software Engineer & Technical Lead with nearly 6 years of experience in .NET 8, Clean Architecture, MS SQL Server optimization, and Enterprise REST/SOAP API integrations.",
+        "Portfolio of Fahad Ashraf — Back-End Engineer with 5+ years of experience in ASP.NET Core MVC, C#, Web API, SQL Server query optimization, B2B/C2C API integrations, and Google Cloud AI.",
 };
 
 export default function RootLayout({

@@ -1,21 +1,21 @@
 import Marquee from 'react-fast-marquee'
 
 const topRowSkills = [
-	{ label: 'C# / .NET 8', tip: 'C# & .NET 8' },
 	{ label: 'ASP.NET', tip: 'ASP.NET Core & MVC' },
-	{ label: 'EF Core', tip: 'Entity Framework Core' },
-	{ label: 'Dapper', tip: 'Dapper Micro-ORM' },
-	{ label: 'MSSQL', tip: 'MS SQL Server' },
-	{ label: 'PGSQL', tip: 'PostgreSQL' },
+	{ label: 'C#', tip: 'C# / .NET Framework' },
+	{ label: 'Web API', tip: 'RESTful Web API' },
+	{ label: 'MSSQL', tip: 'MS SQL Server & T-SQL' },
+	{ label: 'MySQL', tip: 'MySQL & SSRS' },
+	{ label: 'ADO.NET', tip: 'ADO.NET & WinForms' },
 ]
 
 const bottomRowSkills = [
-	{ label: 'WSO2', tip: 'WSO2 API Gateway' },
-	{ label: 'Redis', tip: 'Redis Caching' },
-	{ label: 'Docker', tip: 'Docker & CI/CD' },
-	{ label: 'React', tip: 'React & Node.js' },
-	{ label: 'xUnit', tip: 'xUnit Testing' },
-	{ label: 'Vertex AI', tip: 'Gemini & Vertex AI' },
+	{ label: 'Swagger', tip: 'Swagger / OpenAPI' },
+	{ label: 'Vertex AI', tip: 'Google Cloud Vertex AI' },
+	{ label: 'ADK', tip: 'AI Agent Dev Kit (ADK)' },
+	{ label: 'Angular', tip: 'AngularJS / Angular Integration' },
+	{ label: 'JMeter', tip: 'JMeter & Postman' },
+	{ label: 'IIS / Git', tip: 'IIS, Git & GitHub' },
 ]
 
 export default function Skills2() {
@@ -31,9 +31,9 @@ export default function Skills2() {
 										<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
 											<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 										</svg>
-										<span className="text-linear-4 d-flex align-items-center"> Technical Stack </span>
+										<span className="text-linear-4 d-flex align-items-center"> Technical Skills </span>
 									</div>
-									<h3>Core Competencies</h3>
+									<h3>My Skills</h3>
 								</div>
 								<div className="container mt-8">
 									<div className="row">
@@ -82,32 +82,44 @@ export default function Skills2() {
 														<ul className="ps-3 d-flex flex-column justify-content-between h-100 position-relative">
 															<li className="mb-3">
 																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Architecture:</p>
-																	<span className="text-300">Clean Architecture, DDD, Microservices, Technical Project Management, Code Reviews, Agile/Scrum</span>
+																	<p className="text-dark text-nowrap mb-0">Backend:</p>
+																	<span className="text-300">ASP.NET Core MVC, ASP.NET MVC, C#, Web API, ADO.NET, .NET Framework, WinForms</span>
 																</div>
 															</li>
 															<li className="mb-3">
 																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Microsoft Stack:</p>
-																	<span className="text-300">Visual Studio, C#, ASP.NET MVC, ASP.NET Core / .NET 8, Web API, EF Core, Dapper, React, Node.js</span>
+																	<p className="text-dark text-nowrap mb-0">Database:</p>
+																	<span className="text-300">MS SQL Server, MySQL, Stored Procedures, Query Optimization, SSRS</span>
 																</div>
 															</li>
 															<li className="mb-3">
 																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">API Gateways:</p>
-																	<span className="text-300">RESTful &amp; SOAP Integrations, WSO2 API Gateway, Webhooks, OAuth 2.0, JWT, RBAC (NADRA, FBR, SECP, 1Link)</span>
+																	<p className="text-dark text-nowrap mb-0">Frontend:</p>
+																	<span className="text-300">HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap, AngularJS (integration)</span>
 																</div>
 															</li>
 															<li className="mb-3">
 																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Databases:</p>
-																	<span className="text-300">MS SQL Server (T-SQL, Stored Procedures, Execution Plans, Index Tuning), PostgreSQL, Redis Caching</span>
+																	<p className="text-dark text-nowrap mb-0">API &amp; Integr.:</p>
+																	<span className="text-300">RESTful APIs, B2B/C2C API Integration, Swagger/OpenAPI, Third-party API Consumption</span>
 																</div>
 															</li>
 															<li className="mb-3">
 																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">DevOps &amp; AI:</p>
-																	<span className="text-300">Docker, GitHub Actions CI/CD, Git, xUnit Integration Testing, Google Cloud Vertex AI / Gemini ADK</span>
+																	<p className="text-dark text-nowrap mb-0">Cloud &amp; AI:</p>
+																	<span className="text-300">Google Cloud, Vertex AI, Gemini Models, Prompt Engineering, AI Agent Dev (ADK)</span>
+																</div>
+															</li>
+															<li className="mb-3">
+																<div className="d-flex flex-column flex-md-row gap-2">
+																	<p className="text-dark text-nowrap mb-0">Tools:</p>
+																	<span className="text-300">Git, GitHub, Slack, Postman, Jira, Visual Studio, JMeter, IIS, Zoom</span>
+																</div>
+															</li>
+															<li className="mb-0">
+																<div className="d-flex flex-column flex-md-row gap-2">
+																	<p className="text-dark text-nowrap mb-0">Practices:</p>
+																	<span className="text-300">Agile/Scrum, Code Review, OOP, MVC Architecture, SDLC, Cross-team Collaboration</span>
 																</div>
 															</li>
 														</ul>

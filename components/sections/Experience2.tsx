@@ -14,50 +14,53 @@ interface ExperienceItem {
 
 const experiences: ExperienceItem[] = [
 	{
-		id: 'ppra',
-		company: 'PPRA (EPADS National Platform)',
+		id: 'epads',
+		company: 'EPads (PPRA) — National E-Procurement',
 		shortLocation: 'Islamabad, Pakistan',
 		period: 'Mar 2025 – Present',
-		role: 'Senior Software Engineer (.NET / Backend Architecture & Integrations)',
+		role: 'Back-End Engineer',
 		highlights: [
-			'Architected core backend services and RESTful APIs in Visual Studio (C# / .NET 8) supporting 9,800+ public agencies, 43,000+ vendors, and 526,000+ annual transactions worth Rs. 1,408B at 99.9% uptime.',
-			'Designed secure API gateways and middleware via WSO2 connecting national identity, tax, and banking systems (NADRA biometric, FBR, SECP, 1Link) with automated retries and audit trails.',
-			'Refactored critical MS SQL Server stored procedures, execution plans, and indexing strategies, achieving a verified 60% to 80% query latency reduction under peak concurrent load.',
-			'Coordinated cross-functional delivery across backend, frontend, and QA teams; instituted Clean Architecture standards, code reviews, and xUnit integration testing.',
+			'Develop and maintain scalable backend modules using ASP.NET Core MVC and Web API — platform serves 9,800+ agencies and 43,000+ vendors, processing 526,000+ transactions (Rs. 1,408B) in FY 2024-25.',
+			'Optimized stored procedures and SQL Server queries, achieving 60–80% reduction in query execution time, significantly improving system stability and reliability under production load.',
+			'Integrated B2B and C2C third-party APIs (FBR, NADRA, SECP, PEC) enabling real-time data verification and seamless cross-system exchange at national scale.',
+			'Collaborated with Angular frontend teams across departments, maintaining consistent API contracts and clear technical documentation to ensure smooth cross-team coordination.',
+			'Created and maintained technical documentation: API specs, database schemas, and system flowcharts — enabling distributed team onboarding and long-term maintainability.',
 		],
-		stack: ['C# / .NET 8', 'ASP.NET Core', 'MS SQL Server', 'WSO2 API Gateway', 'Clean Architecture', 'xUnit'],
+		stack: ['ASP.NET Core MVC', 'C#', 'Web API', 'SQL Server', 'Stored Procedures', 'Angular', 'Git', 'IIS'],
 		iconClass: 'ri-government-fill',
 	},
 	{
 		id: 'komatsu',
-		company: 'Komatsu Pakistan Soft',
+		company: 'Komatsu Pakistan Soft (Pvt.) Ltd.',
 		shortLocation: 'Islamabad, Pakistan',
 		period: 'Jan 2023 – Feb 2025',
-		role: 'Software Engineer (.NET Core & Enterprise Systems)',
+		role: 'Associate Software Engineer',
 		highlights: [
-			'Developed and maintained C# and .NET Core enterprise systems for international equipment telemetry, pricing, and quotation pipelines with 99.9% availability.',
-			'Refactored legacy relational database models for reporting consistency and automated CI/CD release workflows using Git and Docker to shorten deployment cycles.',
+			'Led end-to-end development of a CPQ (Configure, Price, Quote) solution — streamlined product configuration, pricing, and quote generation; integrated third-party platforms for seamless data exchange.',
+			'Optimized SQL queries and database architecture, improving system response times and reliability under production load.',
+			'Reduced manual testing cycles by implementing automation scripts; conducted thorough QA to ensure reliable, bug-free releases.',
+			'Mentored junior developers and engaged directly with clients to translate business requirements into detailed technical specifications.',
 		],
-		stack: ['C#', '.NET Core', 'SQL Server', 'Docker', 'Git CI/CD', 'Enterprise Telemetry'],
+		stack: ['ASP.NET MVC', 'C#', 'SQL Server', 'Web API', 'AJAX', 'JavaScript', 'jQuery', 'Bootstrap', 'Git'],
 		iconClass: 'ri-settings-5-fill',
 	},
 	{
 		id: 'appinsnap',
-		company: 'App in Snap',
+		company: 'App in Snap (Pvt.) Ltd.',
 		shortLocation: 'Islamabad, Pakistan',
 		period: 'Jan 2021 – Dec 2022',
-		role: 'Software Engineer (C# / .NET MVC, Web API & SQL Server)',
+		role: 'Software Developer → Intern',
 		highlights: [
-			'Built commercial web portals and secure API endpoints using Visual Studio, C#, ASP.NET MVC, Web API, Dapper, and MS SQL Server.',
-			'Implemented role-based access control (RBAC), JWT authentication, and transactional data safeguards across multi-user client applications.',
+			'Built and maintained responsive web applications in C#, ASP.NET, HTML/CSS, and jQuery; resolved front-end/back-end integration issues in Agile sprint cycles.',
+			'Managed version control with Git, executed unit tests, and maintained technical documentation across development lifecycle.',
 		],
-		stack: ['C#', 'ASP.NET MVC', 'Web API', 'Dapper', 'MS SQL Server', 'RBAC & JWT'],
+		stack: ['C#', 'ASP.NET', 'SQL', 'HTML', 'CSS', 'jQuery', 'Git'],
 		iconClass: 'ri-code-box-fill',
 	},
 ]
 
 export default function Experience2() {
-	const [selectedId, setSelectedId] = useState<string>('ppra')
+	const [selectedId, setSelectedId] = useState<string>('epads')
 	const current = experiences.find((item) => item.id === selectedId) || experiences[0]
 
 	return (
@@ -71,15 +74,15 @@ export default function Experience2() {
 									<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
 										<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 									</svg>
-									<span className="text-linear-4 d-flex align-items-center"> Experience </span>
+									<span className="text-linear-4 d-flex align-items-center"> Professional Experience </span>
 								</div>
 								<h3>
-									Nearly 6
+									5+
 									<span className="text-300"> years of </span>
-									enterprise
+									Back-End
 									<span className="text-300">
 										{' '}.NET <br />
-										architecture &amp; technical delivery
+										&amp; enterprise SQL delivery
 									</span>
 								</h3>
 								<div className="row mt-5">

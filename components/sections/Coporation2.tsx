@@ -1,21 +1,24 @@
 import Marquee from "react-fast-marquee";
 
 const integrations = [
-	"EPADS / PPRA",
-	"NADRA Biometric",
-	"FBR Tax Gateway",
-	"SECP Registry",
-	"1Link Banking",
-	"WSO2 API Gateway",
+	"EPads (PPRA)",
+	"FBR API",
+	"NADRA API",
+	"SECP API",
+	"PEC API",
+	"Komatsu CPQ",
+	"DEMS",
+	"OAS",
 ];
 
 const stackBadges = [
-	"C# / .NET 8",
 	"ASP.NET Core MVC",
+	"C# / Web API",
 	"MS SQL Server",
-	"PostgreSQL & Redis",
-	"Docker & CI/CD",
-	"Vertex AI & Gemini ADK",
+	"Stored Procedures",
+	"Swagger / OpenAPI",
+	"Vertex AI & ADK",
+	"IIS & Git",
 ];
 
 export default function Coporation2() {
@@ -32,10 +35,10 @@ export default function Coporation2() {
 											<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
 												<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 											</svg>
-											<span className="text-linear-4 d-flex align-items-center"> Enterprise Scale </span>
+											<span className="text-linear-4 d-flex align-items-center"> Production Scale </span>
 										</div>
 										<h3 className="fw-medium">
-											Architecting systems for <span className="text-300">Rs. 1,408B+ <br /></span> annual volume <span className="text-300">at 99.9% uptime_</span>
+											Powering <span className="text-300">Rs. 1,408B <br /></span> in FY 2024–25 across <span className="text-300">43,000+ vendors_</span>
 										</h3>
 										<div className="my-5 border border-1 rounded-2 p-3">
 											<Marquee className="carouselTicker carouselTicker-left position-relative z-1">
@@ -62,7 +65,7 @@ export default function Coporation2() {
 												<div className="circle-1 position-relative z-0">
 													<div className="circle-2 position-absolute top-50 start-50 translate-middle z-1">
 														<div className="position-absolute top-50 start-50 translate-middle z-2">
-															<img className="w-100 h-100 rounded-circle" src="assets/imgs/coporation/fahad-avatar.png" alt="Muhammad Fahad Ashraf" />
+															<img className="w-100 h-100 rounded-circle" src="assets/imgs/coporation/fahad-avatar.png" alt="Fahad Ashraf" />
 															<svg className="text-primary-2 position-absolute bottom-0 end-0" xmlns="http://www.w3.org/2000/svg" width={9} height={9} viewBox="0 0 5 6" fill="none">
 																<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 															</svg>
@@ -110,38 +113,38 @@ export default function Coporation2() {
 									<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
 										<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 									</svg>
-									<span className="text-linear-4 d-flex align-items-center"> Engineering Milestones </span>
+									<span className="text-linear-4 d-flex align-items-center"> Career Highlights </span>
 								</div>
 								<div className="h-100 position-relative">
 									<ul className="ps-3 d-flex flex-column justify-content-around h-100 position-relative">
 										<li className="position-relative z-1">
 											<div className="d-flex align-items-center gap-2">
 												<p className="text-300 text-nowrap mb-0">2026:</p>
-												<span className="text-dark">Google Cloud Certified — Gemini, Vertex AI &amp; ADK</span>
+												<span className="text-dark">Google Cloud Credly Verified — ADK &amp; Vertex AI</span>
 											</div>
 										</li>
 										<li className="position-relative z-1">
 											<div className="d-flex align-items-center gap-2">
 												<p className="text-300 text-nowrap mb-0">2025:</p>
-												<span className="text-dark">EPADS National Platform (.NET 8, 9,800+ agencies)</span>
+												<span className="text-dark">EPads (PPRA) — 9,800+ agencies, 526K+ txns</span>
 											</div>
 										</li>
 										<li className="position-relative z-1">
 											<div className="d-flex align-items-center gap-2">
 												<p className="text-300 text-nowrap mb-0">2025:</p>
-												<span className="text-dark">WSO2 Gateways (NADRA, FBR, SECP, 1Link)</span>
+												<span className="text-dark">B2B/C2C APIs — FBR, NADRA, SECP, PEC</span>
 											</div>
 										</li>
 										<li className="position-relative z-1">
 											<div className="d-flex align-items-center gap-2">
 												<p className="text-300 text-nowrap mb-0">2023:</p>
-												<span className="text-dark">Komatsu Soft — .NET Core Telemetry &amp; CI/CD</span>
+												<span className="text-dark">Komatsu Soft — End-to-End CPQ &amp; QA Scripts</span>
 											</div>
 										</li>
 										<li className="position-relative z-1">
 											<div className="d-flex align-items-center gap-2">
 												<p className="text-300 text-nowrap mb-0">2021:</p>
-												<span className="text-dark">App in Snap — ASP.NET MVC, Web API &amp; RBAC</span>
+												<span className="text-dark">App in Snap — C#, ASP.NET, HTML/CSS &amp; jQuery</span>
 											</div>
 										</li>
 									</ul>

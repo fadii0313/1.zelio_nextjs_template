@@ -15,8 +15,8 @@ export default function Header2({ scroll, isMobileMenu, handleMobileMenu, isOffC
 							</a>
 							<div className="container py-3 px-4">
 								<Link className="navbar-brand d-flex main-logo align-items-center" href="/">
-									<img src="assets/imgs/home-page-2/template/favicon.svg" alt="Fahad.dev" />
-									<span className="fs-4 ms-2">Fahad.dev</span>
+									<img src="assets/imgs/home-page-2/template/favicon.svg" alt="FahadAshraf.dev" />
+									<span className="fs-4 ms-2">FahadAshraf.dev</span>
 								</Link>
 								<div className="d-none d-lg-flex">
 									<div className="collapse navbar-collapse" id="navbarSupportedContent">

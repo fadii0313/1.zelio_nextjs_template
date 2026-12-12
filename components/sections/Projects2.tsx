@@ -23,40 +23,49 @@ const swiperOptions = {
 
 const projects = [
 	{
-		title: "EPADS National E-Procurement Platform",
+		title: "EPads — National E-Procurement Platform (PPRA)",
 		description:
-			"Architected core backend services and RESTful APIs supporting 9,800+ public agencies, 43,000+ vendors, and 526,000+ annual transactions worth Rs. 1,408B at 99.9% uptime.",
-		client: "Public Procurement Regulatory Authority (PPRA)",
+			"Scalable ASP.NET Core MVC and Web API backend modules serving 9,800+ government agencies and 43,000+ vendors, processing 526,000+ transactions (Rs. 1,408B in FY 2024-25) with B2B/C2C integrations (FBR, NADRA, SECP, PEC).",
+		client: "PPRA — Government of Pakistan",
 		timeline: "Mar 2025 – Present",
-		technologies: "C#, .NET 8, MS SQL Server, Clean Architecture, WSO2, xUnit",
-		impact: "60–80% SQL query latency reduction under peak load",
+		technologies: "ASP.NET Core MVC, Web API, C#, SQL Server, Angular, IIS",
+		impact: "60–80% reduction in SQL query execution time",
 	},
 	{
-		title: "National Identity & Financial API Gateways",
+		title: "CPQ Solution — Configure, Price, Quote",
 		description:
-			"Designed secure API gateways and middleware via WSO2 connecting NADRA biometric verification, FBR tax, SECP registry, and 1Link banking systems with automated retries and audit trails.",
-		client: "EPADS / Government Integrations",
-		timeline: "2025 – Present",
-		technologies: "WSO2 API Gateway, REST & SOAP, OAuth 2.0, JWT, RBAC",
-		impact: "Mission-critical resilient webhook & gateway pipelines",
-	},
-	{
-		title: "Enterprise Equipment Telemetry & Quotation Suite",
-		description:
-			"Developed and maintained C# and .NET Core enterprise systems for international equipment telemetry, pricing, and quotation pipelines alongside modernized relational reporting schemas.",
-		client: "Komatsu Pakistan Soft",
+			"Led end-to-end development of an enterprise CPQ solution streamlining product configuration, pricing, and quote generation, with third-party platform integrations, SQL optimization, and QA automation scripts.",
+		client: "Komatsu Pakistan Soft (Pvt.) Ltd.",
 		timeline: "Jan 2023 – Feb 2025",
-		technologies: "C#, .NET Core, SQL Server, Docker, Git CI/CD",
-		impact: "99.9% system availability & automated CI/CD releases",
+		technologies: "ASP.NET MVC, C#, SQL Server, Web API, AJAX, JavaScript, jQuery",
+		impact: "Faster releases & streamlined enterprise quoting",
 	},
 	{
-		title: "Commercial Web Portals & RBAC API Platform",
+		title: "DEMS — Defence Recruitment System",
 		description:
-			"Built commercial web portals and secure Web API endpoints with Dapper data access, role-based access control (RBAC), JWT authentication, and transactional safeguards.",
-		client: "App in Snap",
-		timeline: "Jan 2021 – Dec 2022",
-		technologies: "Visual Studio, C#, ASP.NET MVC, Web API, Dapper, MS SQL Server",
-		impact: "Multi-user enterprise portals with hardened access control",
+			"Complete online application and recruitment platform built for security forces, handling high-volume candidate applications, eligibility workflows, and back-office processing.",
+		client: "Security Forces / Public Sector",
+		timeline: "Enterprise Delivery",
+		technologies: "MVC .NET, C#, AJAX, SQL Server",
+		impact: "End-to-end digital recruitment workflow",
+	},
+	{
+		title: "OAS — Office Automation System",
+		description:
+			"Inter-departmental communication and document routing platform enabling structured tracking, approvals, and workflow visibility across organizational units.",
+		client: "Enterprise / Government",
+		timeline: "Enterprise Delivery",
+		technologies: "MVC .NET, C#, JavaScript, Bootstrap, SQL Server",
+		impact: "Streamlined inter-departmental document routing",
+	},
+	{
+		title: "Excise & Taxation Management System",
+		description:
+			"End-to-end tax record and compliance management platform built for a government department using ASP.NET Core MVC, C#, and MS SQL Server.",
+		client: "Government Department",
+		timeline: "Public Sector Delivery",
+		technologies: "ASP.NET Core MVC, C#, MS SQL Server",
+		impact: "Centralized tax record & compliance management",
 	},
 ]
 
@@ -72,9 +81,9 @@ export default function Projects2() {
 									<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
 										<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 									</svg>
-									<span className="text-linear-4 d-flex align-items-center"> Systems &amp; Projects </span>
+									<span className="text-linear-4 d-flex align-items-center"> Key Projects </span>
 								</div>
-								<h3>Key Platforms Delivered</h3>
+								<h3>Systems &amp; Platforms Delivered</h3>
 								<div className="position-relative">
 									<Swiper {...swiperOptions} className="swiper slider-two pb-3 position-relative">
 										<div className="swiper-wrapper">
@@ -92,7 +101,7 @@ export default function Projects2() {
 																	<li className="text-secondary-2 mb-3 border-bottom pb-3">Project Info</li>
 																	<li className="text-dark mb-3 border-bottom pb-3">
 																		<div className="d-flex justify-content-between gap-3">
-																			<p className="text-dark mb-0">Organization</p>
+																			<p className="text-dark mb-0">Domain / Org</p>
 																			<p className="text-300 mb-0 text-end">{project.client}</p>
 																		</div>
 																	</li>
@@ -110,7 +119,7 @@ export default function Projects2() {
 																	</li>
 																	<li className="text-dark mb-3 border-bottom pb-3">
 																		<div className="d-flex justify-content-between gap-3">
-																			<p className="text-dark mb-0">Key Outcome</p>
+																			<p className="text-dark mb-0">Impact</p>
 																			<p className="text-secondary-2 mb-0 text-end">{project.impact}</p>
 																		</div>
 																	</li>
@@ -120,7 +129,7 @@ export default function Projects2() {
 																		<svg xmlns="http://www.w3.org/2000/svg" width={13} height={13} viewBox="0 0 13 13" fill="none">
 																			<path d="M11.0037 3.91421L2.39712 12.5208L0.98291 11.1066L9.5895 2.5H2.00373V0.5H13.0037V11.5H11.0037V3.91421Z" fill="#8F8F92" />
 																		</svg>
-																		{' '}Discuss Architecture
+																		{' '}Discuss Project
 																	</Link>
 																	<a href="https://github.com/fadii0313" target="_blank" rel="noopener noreferrer" className="text-300 border-bottom border-1 px-2 pb-2 link-hover">
 																		<svg xmlns="http://www.w3.org/2000/svg" width={24} height={25} viewBox="0 0 24 25" fill="none">

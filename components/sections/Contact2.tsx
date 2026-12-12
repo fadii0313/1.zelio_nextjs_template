@@ -122,7 +122,7 @@ export default function Contact2() {
 									<span className="text-400 fs-6">Phone Number</span>
 									<h6 className="mb-0">+92 313 672 2180</h6>
 								</div>
-								<a href="tel:+923136722180" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Call Muhammad Fahad Ashraf" />
+								<a href="tel:+923136722180" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Call Fahad Ashraf" />
 							</div>
 							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
 								<div className="d-inline-block">
@@ -134,7 +134,7 @@ export default function Contact2() {
 									<span className="text-400 fs-6">Email</span>
 									<h6 className="mb-0">muhammadfahadashraf@gmail.com</h6>
 								</div>
-								<a href="mailto:muhammadfahadashraf@gmail.com" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Email Muhammad Fahad Ashraf" />
+								<a href="mailto:muhammadfahadashraf@gmail.com" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Email Fahad Ashraf" />
 							</div>
 							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
 								<div className="d-inline-block">
@@ -156,7 +156,7 @@ export default function Contact2() {
 								</div>
 								<div className="ps-3 h-100">
 									<span className="text-400 fs-6">Location</span>
-									<h6 className="mb-0">Islamabad, Pakistan (Open to Lahore)</h6>
+									<h6 className="mb-0">Islamabad, Pakistan | Open to Remote</h6>
 								</div>
 								<a href="https://maps.google.com/maps?q=Islamabad,Pakistan" target="_blank" rel="noopener noreferrer" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Location Map" />
 							</div>

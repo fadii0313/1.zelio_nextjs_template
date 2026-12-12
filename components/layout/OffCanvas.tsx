@@ -11,7 +11,7 @@ export default function OffCanvas({ isOffCanvas, handleOffCanvas }: any) {
 				<div className="offCanvas__side-info mb-30">
 					<div className="contact-list mb-30">
 						<p className="fs-6 fw-medium text-200 mb-5">
-							Senior Software Engineer &amp; Backend Architect with nearly 6 years of experience in .NET 8, SQL Server, and enterprise API integrations.
+							Back-End Engineer with 5+ years of experience in ASP.NET Core MVC, C#, Web API, SQL Server, and Google Cloud AI. Open to remote opportunities.
 						</p>
 						<div className="mb-3">
 							<span className="text-400 fs-5">Phone Number</span>
@@ -23,7 +23,7 @@ export default function OffCanvas({ isOffCanvas, handleOffCanvas }: any) {
 						</div>
 						<div className="mb-3">
 							<span className="text-400 fs-5">Location</span>
-							<p className="mb-0">Islamabad, Pakistan (Available for Relocation to Lahore)</p>
+							<p className="mb-0">Islamabad, Pakistan | Open to Remote</p>
 						</div>
 					</div>
 					<div className="contact-list">
