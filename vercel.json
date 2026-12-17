@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/work", "destination": "/#projects", "permanent": true },
+    { "source": "/work-single", "destination": "/#projects", "permanent": true },
+    { "source": "/services", "destination": "/#services", "permanent": true },
+    { "source": "/pricing", "destination": "/", "permanent": true },
+    { "source": "/blog", "destination": "/#blog", "permanent": true },
+    { "source": "/blog-list", "destination": "/#blog", "permanent": true },
+    { "source": "/blog-details", "destination": "/#blog", "permanent": true },
+    { "source": "/blog/:id", "destination": "/#blog", "permanent": true },
+    { "source": "/index-2", "destination": "/", "permanent": true },
+    { "source": "/index-3", "destination": "/", "permanent": true }
+  ]
+}

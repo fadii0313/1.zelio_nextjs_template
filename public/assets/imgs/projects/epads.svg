@@ -1,0 +1,45 @@
+
+<svg width="640" height="460" viewBox="0 0 640 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14181F"/>
+      <stop offset="100%" stop-color="#1B212B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="460" rx="16" fill="url(#g)"/>
+  <rect width="640" height="460" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="638" height="458" rx="15" stroke="#2D3542" stroke-width="2"/>
+
+  <!-- Window bar -->
+  <rect x="0" y="0" width="640" height="44" rx="16" fill="#101318"/>
+  <circle cx="26" cy="22" r="5" fill="#FF5F56"/>
+  <circle cx="44" cy="22" r="5" fill="#FFBD2E"/>
+  <circle cx="62" cy="22" r="5" fill="#27C93F"/>
+  <text x="86" y="27" fill="#7D8899" font-family="Consolas, monospace" font-size="13">epads-ppra.gov.pk // national-platform</text>
+
+  <!-- Title & subtitle -->
+  <text x="34" y="96" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">EPads (PPRA) Platform</text>
+  <text x="34" y="126" fill="#A8FF53" font-family="Consolas, monospace" font-size="15">National E-Procurement Backend &amp; APIs</text>
+
+  <!-- Metric Boxes -->
+  
+    <rect x="34" y="160" width="178" height="106" rx="12" fill="#11151B" stroke="#2A313D"/>
+    <text x="52" y="205" fill="#A8FF53" font-family="Consolas, monospace" font-size="26" font-weight="700">9,800+</text>
+    <text x="52" y="236" fill="#9AA5B5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Public Agencies</text>
+    <rect x="228" y="160" width="178" height="106" rx="12" fill="#11151B" stroke="#2A313D"/>
+    <text x="246" y="205" fill="#A8FF53" font-family="Consolas, monospace" font-size="26" font-weight="700">526K+</text>
+    <text x="246" y="236" fill="#9AA5B5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Txns (FY 24-25)</text>
+    <rect x="422" y="160" width="178" height="106" rx="12" fill="#11151B" stroke="#2A313D"/>
+    <text x="440" y="205" fill="#A8FF53" font-family="Consolas, monospace" font-size="26" font-weight="700">60–80%</text>
+    <text x="440" y="236" fill="#9AA5B5" font-family="Segoe UI, Arial, sans-serif" font-size="13">SQL Latency Cut</text>
+
+  <!-- Architecture flow line -->
+  <rect x="34" y="294" width="572" height="74" rx="10" fill="#10141A" stroke="#252C37"/>
+  <text x="52" y="324" fill="#7D8899" font-family="Consolas, monospace" font-size="12">// STACK &amp; ARCHITECTURE</text>
+  <text x="52" y="349" fill="#E2E8F0" font-family="Consolas, monospace" font-size="14">ASP.NET Core MVC  •  Web API  •  SQL Server  •  FBR/NADRA/SECP</text>
+
+  <rect x="34" y="414" width="572" height="4" rx="2" fill="#A8FF53" fill-opacity="0.7"/>
+</svg>

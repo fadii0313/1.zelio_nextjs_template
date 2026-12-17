@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const focusAreas = [
 	{
-		img: "assets/imgs/home-page-2/blog/img-1.png",
+		img: "assets/imgs/highlights/epads-scale.svg",
 		tag: "EPads (PPRA)",
 		meta: "ASP.NET Core MVC • Web API",
 		title: "National E-Procurement Scale",
@@ -10,7 +10,7 @@ const focusAreas = [
 		href: "#portfolio",
 	},
 	{
-		img: "assets/imgs/home-page-2/blog/img-2.png",
+		img: "assets/imgs/highlights/sql-tuning.svg",
 		tag: "SQL Tuning",
 		meta: "MS SQL Server • Stored Procedures",
 		title: "60–80% Query Execution Speedup",
@@ -18,7 +18,7 @@ const focusAreas = [
 		href: "#services",
 	},
 	{
-		img: "assets/imgs/home-page-2/blog/img-3.png",
+		img: "assets/imgs/highlights/b2b-apis.svg",
 		tag: "B2B / C2C APIs",
 		meta: "FBR • NADRA • SECP • PEC",
 		title: "National API & AI Integrations",

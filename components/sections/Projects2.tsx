@@ -23,6 +23,7 @@ const swiperOptions = {
 
 const projects = [
 	{
+		image: "assets/imgs/projects/epads.svg",
 		title: "EPads — National E-Procurement Platform (PPRA)",
 		description:
 			"Scalable ASP.NET Core MVC and Web API backend modules serving 9,800+ government agencies and 43,000+ vendors, processing 526,000+ transactions (Rs. 1,408B in FY 2024-25) with B2B/C2C integrations (FBR, NADRA, SECP, PEC).",
@@ -32,6 +33,7 @@ const projects = [
 		impact: "60–80% reduction in SQL query execution time",
 	},
 	{
+		image: "assets/imgs/projects/cpq.svg",
 		title: "CPQ Solution — Configure, Price, Quote",
 		description:
 			"Led end-to-end development of an enterprise CPQ solution streamlining product configuration, pricing, and quote generation, with third-party platform integrations, SQL optimization, and QA automation scripts.",
@@ -41,6 +43,7 @@ const projects = [
 		impact: "Faster releases & streamlined enterprise quoting",
 	},
 	{
+		image: "assets/imgs/projects/dems.svg",
 		title: "DEMS — Defence Recruitment System",
 		description:
 			"Complete online application and recruitment platform built for security forces, handling high-volume candidate applications, eligibility workflows, and back-office processing.",
@@ -50,6 +53,7 @@ const projects = [
 		impact: "End-to-end digital recruitment workflow",
 	},
 	{
+		image: "assets/imgs/projects/oas.svg",
 		title: "OAS — Office Automation System",
 		description:
 			"Inter-departmental communication and document routing platform enabling structured tracking, approvals, and workflow visibility across organizational units.",
@@ -59,6 +63,7 @@ const projects = [
 		impact: "Streamlined inter-departmental document routing",
 	},
 	{
+		image: "assets/imgs/projects/excise.svg",
 		title: "Excise & Taxation Management System",
 		description:
 			"End-to-end tax record and compliance management platform built for a government department using ASP.NET Core MVC, C#, and MS SQL Server.",
@@ -90,9 +95,9 @@ export default function Projects2() {
 											{projects.map((project, index) => (
 												<SwiperSlide key={index}>
 													<div className="p-lg-5 p-md-4 p-3 border border-1 mt-5 bg-3">
-														<div className="row">
+														<div className="row align-items-center">
 															<div className="col-lg-5">
-																<img className="w-100 rounded-2" src="assets/imgs/home-page-2/projects/img-1.png" alt={project.title} />
+																<img className="w-100 rounded-2" src={project.image} alt={project.title} />
 															</div>
 															<div className="col-lg-7 ps-lg-5 mt-5 mt-lg-0">
 																<h4 className="text-linear-4">{project.title}</h4>
