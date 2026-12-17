@@ -11,6 +11,9 @@ const integrations = [
 	"Komatsu CPQ",
 	"DEMS",
 	"OAS",
+	"GCUK Security (UK)",
+	"ACC Energy API",
+	"System Castle (USA)",
 ];
 
 const stackBadges = [

@@ -79,6 +79,26 @@ const experiences: ExperienceItem[] = [
 		stack: ['C#', 'ASP.NET', 'SQL', 'HTML', 'CSS', 'jQuery', 'Git'],
 		iconClass: 'ri-code-box-fill',
 	},
+	{
+		id: 'freelance',
+		company: 'Freelance & Global Consulting',
+		shortLocation: 'UK • USA • Pakistan Clients',
+		period: 'International Consulting',
+		role: 'Freelance Back-End & Integration Consultant',
+		highlights: [
+			<>
+				<strong className="text-primary-2">GCUK Security Group</strong> (<a href="https://gpcs.uk/" target="_blank" rel="noopener noreferrer" className="text-secondary-2 text-decoration-underline">gpcs.uk</a>) — Delivered client platform solution for a UK-based security group.
+			</>,
+			<>
+				<strong className="text-primary-2">ACC Energy API Integration</strong> — Built third-party <span className="text-secondary-2">ACC Energy API</span> integration for UK and local client workflows.
+			</>,
+			<>
+				<strong className="text-primary-2">System Castle (USA)</strong> — Technical consulting for a US-based company covering hiring, recruitment, and documentation processes.
+			</>,
+		],
+		stack: ['RESTful APIs', 'ACC Energy API', 'UK Client Delivery', 'USA Consulting', 'Hiring & Docs Process'],
+		iconClass: 'ri-global-line',
+	},
 ]
 
 export default function Experience2() {
