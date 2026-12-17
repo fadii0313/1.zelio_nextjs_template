@@ -1,3 +1,5 @@
+'use client'
+import { useState } from 'react'
 import Marquee from 'react-fast-marquee'
 
 const topRowSkills = [
@@ -18,7 +20,50 @@ const bottomRowSkills = [
 	{ label: 'IIS / Git', tip: 'IIS, Git & GitHub' },
 ]
 
+type SkillCategory = 'All' | 'Backend' | 'Database' | 'APIs & AI' | 'Frontend & Tools'
+
+interface SkillItem {
+	name: string
+	category: Exclude<SkillCategory, 'All'>
+	core?: boolean
+}
+
+const skillMatrix: SkillItem[] = [
+	{ name: 'ASP.NET Core MVC', category: 'Backend', core: true },
+	{ name: 'ASP.NET MVC', category: 'Backend', core: true },
+	{ name: 'C#', category: 'Backend', core: true },
+	{ name: 'Web API', category: 'Backend', core: true },
+	{ name: 'ADO.NET', category: 'Backend' },
+	{ name: '.NET Framework', category: 'Backend' },
+	{ name: 'WinForms', category: 'Backend' },
+	{ name: 'MS SQL Server', category: 'Database', core: true },
+	{ name: 'Stored Procedures', category: 'Database', core: true },
+	{ name: 'Query Optimization (60–80%)', category: 'Database', core: true },
+	{ name: 'MySQL', category: 'Database' },
+	{ name: 'SSRS', category: 'Database' },
+	{ name: 'RESTful APIs', category: 'APIs & AI', core: true },
+	{ name: 'B2B / C2C API Integration', category: 'APIs & AI', core: true },
+	{ name: 'Swagger / OpenAPI', category: 'APIs & AI' },
+	{ name: 'Third-party API Consumption', category: 'APIs & AI' },
+	{ name: 'Google Cloud Vertex AI', category: 'APIs & AI', core: true },
+	{ name: 'AI Agent Dev (ADK)', category: 'APIs & AI', core: true },
+	{ name: 'Gemini Models & Prompting', category: 'APIs & AI' },
+	{ name: 'HTML5 / CSS3', category: 'Frontend & Tools' },
+	{ name: 'JavaScript / jQuery / AJAX', category: 'Frontend & Tools' },
+	{ name: 'Bootstrap', category: 'Frontend & Tools' },
+	{ name: 'AngularJS Integration', category: 'Frontend & Tools' },
+	{ name: 'IIS & Visual Studio', category: 'Frontend & Tools', core: true },
+	{ name: 'Git / GitHub', category: 'Frontend & Tools' },
+	{ name: 'Postman & JMeter', category: 'Frontend & Tools' },
+	{ name: 'Jira & Agile/Scrum', category: 'Frontend & Tools' },
+]
+
+const categories: SkillCategory[] = ['All', 'Backend', 'Database', 'APIs & AI', 'Frontend & Tools']
+
 export default function Skills2() {
+	const [activeCat, setActiveCat] = useState<SkillCategory>('All')
+	const visibleSkills = activeCat === 'All' ? skillMatrix : skillMatrix.filter((s) => s.category === activeCat)
+
 	return (
 		<>
 			<section id="skills" className="section-skills-2 pt-5">
@@ -31,15 +76,15 @@ export default function Skills2() {
 										<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
 											<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
 										</svg>
-										<span className="text-linear-4 d-flex align-items-center"> Technical Skills </span>
+										<span className="text-linear-4 d-flex align-items-center"> Interactive Skill Matrix </span>
 									</div>
-									<h3>My Skills</h3>
+									<h3>Technical Stack &amp; Practices</h3>
 								</div>
-								<div className="container mt-8">
-									<div className="row">
-										<div className="col-lg-6">
+								<div className="container mt-6">
+									<div className="row align-items-center">
+										<div className="col-lg-5">
 											<div className="row">
-												<div className="col-lg-10 col-md-9 mx-auto overflow-hidden">
+												<div className="col-lg-11 mx-auto overflow-hidden">
 													<Marquee className="carouselTicker carouselTicker-right position-relative z-1" direction="right">
 														<ul className="carouselTicker__list m-0">
 															{topRowSkills.map((skill) => (
@@ -56,7 +101,7 @@ export default function Skills2() {
 														</ul>
 													</Marquee>
 												</div>
-												<div className="col-lg-8 col-md-7 col-10 mx-auto overflow-hidden">
+												<div className="col-lg-9 col-10 mx-auto overflow-hidden">
 													<Marquee className="carouselTicker carouselTicker-left position-relative z-1">
 														<ul className="carouselTicker__list m-0">
 															{bottomRowSkills.map((skill) => (
@@ -75,57 +120,38 @@ export default function Skills2() {
 												</div>
 											</div>
 										</div>
-										<div className="col-lg-6 border-start-md mt-lg-0 mt-5">
-											<div className="row">
-												<div className="col-md-10 mx-auto">
-													<div className="h-100 position-relative">
-														<ul className="ps-3 d-flex flex-column justify-content-between h-100 position-relative">
-															<li className="mb-3">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Backend:</p>
-																	<span className="text-300">ASP.NET Core MVC, ASP.NET MVC, C#, Web API, ADO.NET, .NET Framework, WinForms</span>
-																</div>
-															</li>
-															<li className="mb-3">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Database:</p>
-																	<span className="text-300">MS SQL Server, MySQL, Stored Procedures, Query Optimization, SSRS</span>
-																</div>
-															</li>
-															<li className="mb-3">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Frontend:</p>
-																	<span className="text-300">HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap, AngularJS (integration)</span>
-																</div>
-															</li>
-															<li className="mb-3">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">API &amp; Integr.:</p>
-																	<span className="text-300">RESTful APIs, B2B/C2C API Integration, Swagger/OpenAPI, Third-party API Consumption</span>
-																</div>
-															</li>
-															<li className="mb-3">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Cloud &amp; AI:</p>
-																	<span className="text-300">Google Cloud, Vertex AI, Gemini Models, Prompt Engineering, AI Agent Dev (ADK)</span>
-																</div>
-															</li>
-															<li className="mb-3">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Tools:</p>
-																	<span className="text-300">Git, GitHub, Slack, Postman, Jira, Visual Studio, JMeter, IIS, Zoom</span>
-																</div>
-															</li>
-															<li className="mb-0">
-																<div className="d-flex flex-column flex-md-row gap-2">
-																	<p className="text-dark text-nowrap mb-0">Practices:</p>
-																	<span className="text-300">Agile/Scrum, Code Review, OOP, MVC Architecture, SDLC, Cross-team Collaboration</span>
-																</div>
-															</li>
-														</ul>
-													</div>
-												</div>
+
+										<div className="col-lg-7 border-start-md mt-lg-0 mt-5 ps-lg-5">
+											<div className="d-flex flex-wrap gap-2 mb-4">
+												{categories.map((cat) => (
+													<button
+														key={cat}
+														type="button"
+														onClick={() => setActiveCat(cat)}
+														className={`interactive-tab-btn btn btn-sm border border-1 rounded-2 px-3 py-1 fs-7 font-monospace ${
+															activeCat === cat ? 'active text-primary-2' : 'text-300'
+														}`}
+													>
+														{cat}
+													</button>
+												))}
 											</div>
+
+											<div className="d-flex flex-wrap gap-2 mb-4">
+												{visibleSkills.map((item) => (
+													<span
+														key={item.name}
+														className="skill-chip border border-1 rounded-2 px-3 py-1 fs-7 font-monospace text-dark d-inline-flex align-items-center gap-2"
+													>
+														{item.core && <i className="ri-sparkling-2-fill text-primary-2 fs-8" />}
+														<span>{item.name}</span>
+													</span>
+												))}
+											</div>
+
+											<p className="fs-7 text-300 mb-0 font-monospace">
+												<span className="text-primary-2">Practices:</span> Agile/Scrum • Code Review • OOP • MVC Architecture • SDLC • Cross-team Collaboration
+											</p>
 										</div>
 									</div>
 								</div>

@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { ReactNode, useState } from 'react'
 
 interface ExperienceItem {
 	id: string
@@ -7,7 +7,7 @@ interface ExperienceItem {
 	shortLocation: string
 	period: string
 	role: string
-	highlights: string[]
+	highlights: ReactNode[]
 	stack: string[]
 	iconClass: string
 }
@@ -20,11 +20,21 @@ const experiences: ExperienceItem[] = [
 		period: 'Mar 2025 – Present',
 		role: 'Back-End Engineer',
 		highlights: [
-			'Develop and maintain scalable backend modules using ASP.NET Core MVC and Web API — platform serves 9,800+ agencies and 43,000+ vendors, processing 526,000+ transactions (Rs. 1,408B) in FY 2024-25.',
-			'Optimized stored procedures and SQL Server queries, achieving 60–80% reduction in query execution time, significantly improving system stability and reliability under production load.',
-			'Integrated B2B and C2C third-party APIs (FBR, NADRA, SECP, PEC) enabling real-time data verification and seamless cross-system exchange at national scale.',
-			'Collaborated with Angular frontend teams across departments, maintaining consistent API contracts and clear technical documentation to ensure smooth cross-team coordination.',
-			'Created and maintained technical documentation: API specs, database schemas, and system flowcharts — enabling distributed team onboarding and long-term maintainability.',
+			<>
+				Develop and maintain scalable backend modules using <span className="text-secondary-2">ASP.NET Core MVC</span> and <span className="text-secondary-2">Web API</span> — platform serves <strong className="text-primary-2">9,800+ agencies</strong>, <strong className="text-primary-2">43,000+ vendors</strong>, and <strong className="text-primary-2">526,000+ transactions (Rs. 1,408B)</strong> in FY 2024-25.
+			</>,
+			<>
+				Optimized stored procedures and SQL Server queries, achieving a <strong className="text-primary-2">60–80% reduction</strong> in query execution time, significantly improving system stability under production load.
+			</>,
+			<>
+				Integrated B2B and C2C third-party APIs (<span className="text-secondary-2">FBR, NADRA, SECP, PEC</span>) enabling real-time data verification and seamless cross-system exchange at national scale.
+			</>,
+			<>
+				Collaborated with Angular frontend teams across departments, maintaining consistent API contracts and clear technical documentation.
+			</>,
+			<>
+				Created and maintained API specs, database schemas, and system flowcharts — enabling distributed team onboarding and long-term maintainability.
+			</>,
 		],
 		stack: ['ASP.NET Core MVC', 'C#', 'Web API', 'SQL Server', 'Stored Procedures', 'Angular', 'Git', 'IIS'],
 		iconClass: 'ri-government-fill',
@@ -36,10 +46,18 @@ const experiences: ExperienceItem[] = [
 		period: 'Jan 2023 – Feb 2025',
 		role: 'Associate Software Engineer',
 		highlights: [
-			'Led end-to-end development of a CPQ (Configure, Price, Quote) solution — streamlined product configuration, pricing, and quote generation; integrated third-party platforms for seamless data exchange.',
-			'Optimized SQL queries and database architecture, improving system response times and reliability under production load.',
-			'Reduced manual testing cycles by implementing automation scripts; conducted thorough QA to ensure reliable, bug-free releases.',
-			'Mentored junior developers and engaged directly with clients to translate business requirements into detailed technical specifications.',
+			<>
+				Led end-to-end development of a <strong className="text-primary-2">CPQ (Configure, Price, Quote)</strong> solution — streamlined product configuration, pricing, and quote generation; integrated third-party platforms.
+			</>,
+			<>
+				Optimized <span className="text-secondary-2">SQL queries</span> and database architecture, improving system response times and reliability under production load.
+			</>,
+			<>
+				Reduced manual testing cycles by implementing <strong className="text-primary-2">automation scripts</strong> and conducting thorough QA for bug-free releases.
+			</>,
+			<>
+				Mentored junior developers and engaged directly with clients to translate business requirements into detailed technical specifications.
+			</>,
 		],
 		stack: ['ASP.NET MVC', 'C#', 'SQL Server', 'Web API', 'AJAX', 'JavaScript', 'jQuery', 'Bootstrap', 'Git'],
 		iconClass: 'ri-settings-5-fill',
@@ -51,8 +69,12 @@ const experiences: ExperienceItem[] = [
 		period: 'Jan 2021 – Dec 2022',
 		role: 'Software Developer → Intern',
 		highlights: [
-			'Built and maintained responsive web applications in C#, ASP.NET, HTML/CSS, and jQuery; resolved front-end/back-end integration issues in Agile sprint cycles.',
-			'Managed version control with Git, executed unit tests, and maintained technical documentation across development lifecycle.',
+			<>
+				Built and maintained responsive web applications in <span className="text-secondary-2">C#, ASP.NET, HTML/CSS, and jQuery</span>; resolved front-end/back-end integration issues in Agile sprint cycles.
+			</>,
+			<>
+				Managed version control with Git, executed unit tests, and maintained technical documentation across the development lifecycle.
+			</>,
 		],
 		stack: ['C#', 'ASP.NET', 'SQL', 'HTML', 'CSS', 'jQuery', 'Git'],
 		iconClass: 'ri-code-box-fill',
@@ -97,7 +119,8 @@ export default function Experience2() {
 														onClick={() => setSelectedId(exp.id)}
 														className={`technology border rounded-3 p-3 text-start bg-transparent ${isActive ? 'border-primary-2' : 'border-1'}`}
 														style={{
-															borderColor: isActive ? '#a8ff53' : undefined,
+															borderColor: isActive ? 'var(--tc-theme-primary-2)' : undefined,
+															borderLeftWidth: isActive ? '4px' : undefined,
 															cursor: 'pointer',
 														}}
 													>
@@ -107,7 +130,7 @@ export default function Experience2() {
 															</div>
 															<div className="d-flex flex-column ms-2">
 																<h5 className="mb-1 fs-6">{exp.company}</h5>
-																<span className="text-300 fs-7">{exp.period}</span>
+																<span className="text-300 fs-7 font-monospace">{exp.period}</span>
 															</div>
 														</div>
 													</button>
@@ -116,8 +139,13 @@ export default function Experience2() {
 										</div>
 									</div>
 									<div className="col-lg-8 ps-lg-5 mt-5 mt-lg-0">
-										<h6 className="text-linear-4">{current.role}</h6>
-										<p className="text-300 fs-7 mb-0">{current.shortLocation} • {current.period}</p>
+										<div className="d-flex flex-wrap align-items-center justify-content-between gap-2">
+											<h6 className="text-linear-4 mb-0">{current.role}</h6>
+											<span className="border border-1 rounded-pill px-3 py-1 fs-8 font-monospace text-primary-2 bg-3">
+												{current.period}
+											</span>
+										</div>
+										<p className="text-300 fs-7 mt-1 mb-0">{current.shortLocation}</p>
 										<ul className="mt-4">
 											{current.highlights.map((point, idx) => (
 												<li key={idx} className="text-dark mb-3">
@@ -125,9 +153,9 @@ export default function Experience2() {
 												</li>
 											))}
 										</ul>
-										<div className="d-flex flex-wrap align-items-center gap-3 mt-7">
+										<div className="d-flex flex-wrap align-items-center gap-2 mt-5">
 											{current.stack.map((tech) => (
-												<span key={tech} className="text-300 border border-1 px-3 py-1 rounded-1">
+												<span key={tech} className="skill-chip text-300 border border-1 px-3 py-1 rounded-2 fs-7 font-monospace bg-3">
 													{tech}
 												</span>
 											))}

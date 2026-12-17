@@ -8,6 +8,13 @@ export default function Contact2() {
 	const [subject, setSubject] = useState('')
 	const [message, setMessage] = useState('')
 	const [status, setStatus] = useState<string | null>(null)
+	const [copied, setCopied] = useState<'email' | 'phone' | null>(null)
+
+	const copyContact = (val: string, field: 'email' | 'phone') => {
+		navigator.clipboard?.writeText(val)
+		setCopied(field)
+		setTimeout(() => setCopied(null), 1800)
+	}
 
 	const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
 		e.preventDefault()
@@ -32,6 +39,10 @@ export default function Contact2() {
 						<div className="col-lg-7 pb-5 pb-lg-0">
 							<div className="position-relative">
 								<div className="position-relative z-2">
+									<div className="d-inline-flex align-items-center gap-2 border border-1 rounded-pill px-3 py-1 bg-3 mb-3">
+										<span className="status-dot-pulse" />
+										<span className="fs-7 font-monospace text-dark">Open to Remote Back-End / .NET Roles</span>
+									</div>
 									<h3 className="text-primary-2 mb-3">Let’s connect</h3>
 									<form onSubmit={handleSubmit}>
 										<div className="row g-3">
@@ -112,29 +123,45 @@ export default function Contact2() {
 							</div>
 						</div>
 						<div className="col-lg-5 d-flex flex-column ps-lg-8">
-							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
-								<div className="d-inline-block">
-									<div className="icon-flip flex-nowrap icon-shape icon-xxl border border-1 rounded-3 bg-3">
-										<i className="ri-phone-fill text-primary-2 fs-26" />
+							<div className="d-flex align-items-center justify-content-between mb-3 gap-2">
+								<a href="tel:+923136722180" className="d-flex align-items-center text-decoration-none">
+									<div className="d-inline-block flex-shrink-0">
+										<div className="icon-flip flex-nowrap icon-shape icon-xxl border border-1 rounded-3 bg-3">
+											<i className="ri-phone-fill text-primary-2 fs-26" />
+										</div>
 									</div>
-								</div>
-								<div className="ps-3 h-100">
-									<span className="text-400 fs-6">Phone Number</span>
-									<h6 className="mb-0">+92 313 672 2180</h6>
-								</div>
-								<a href="tel:+923136722180" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Call Fahad Ashraf" />
+									<div className="ps-3">
+										<span className="text-400 fs-6 d-block">Phone Number</span>
+										<h6 className="mb-0">+92 313 672 2180</h6>
+									</div>
+								</a>
+								<button
+									type="button"
+									onClick={() => copyContact('+92 313 672 2180', 'phone')}
+									className="btn btn-sm border border-1 bg-3 text-300 font-monospace fs-8 px-2 py-1"
+								>
+									{copied === 'phone' ? 'Copied ✓' : 'Copy'}
+								</button>
 							</div>
-							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
-								<div className="d-inline-block">
-									<div className="icon-flip flex-nowrap icon-shape icon-xxl border border-1 rounded-3 bg-3">
-										<i className="ri-mail-fill text-primary-2 fs-26" />
+							<div className="d-flex align-items-center justify-content-between mb-3 gap-2">
+								<a href="mailto:muhammadfahadashraf@gmail.com" className="d-flex align-items-center text-decoration-none overflow-hidden">
+									<div className="d-inline-block flex-shrink-0">
+										<div className="icon-flip flex-nowrap icon-shape icon-xxl border border-1 rounded-3 bg-3">
+											<i className="ri-mail-fill text-primary-2 fs-26" />
+										</div>
 									</div>
-								</div>
-								<div className="ps-3 h-100">
-									<span className="text-400 fs-6">Email</span>
-									<h6 className="mb-0">muhammadfahadashraf@gmail.com</h6>
-								</div>
-								<a href="mailto:muhammadfahadashraf@gmail.com" className="position-absolute top-0 start-0 w-100 h-100" aria-label="Email Fahad Ashraf" />
+									<div className="ps-3 overflow-hidden">
+										<span className="text-400 fs-6 d-block">Email</span>
+										<h6 className="mb-0 text-truncate">muhammadfahadashraf@gmail.com</h6>
+									</div>
+								</a>
+								<button
+									type="button"
+									onClick={() => copyContact('muhammadfahadashraf@gmail.com', 'email')}
+									className="btn btn-sm border border-1 bg-3 text-300 font-monospace fs-8 px-2 py-1 flex-shrink-0"
+								>
+									{copied === 'email' ? 'Copied ✓' : 'Copy'}
+								</button>
 							</div>
 							<div className="d-flex align-items-center mb-3 position-relative d-inline-flex">
 								<div className="d-inline-block">

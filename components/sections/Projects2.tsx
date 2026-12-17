@@ -1,5 +1,7 @@
 'use client'
 import Link from 'next/link'
+import { useRef, useState } from 'react'
+import type { Swiper as SwiperType } from 'swiper'
 import { Autoplay, Navigation, Pagination } from "swiper/modules"
 import { Swiper, SwiperSlide } from "swiper/react"
 
@@ -10,7 +12,8 @@ const swiperOptions = {
 	centeredSlides: false,
 	loop: true,
 	autoplay: {
-		delay: 5000,
+		delay: 5500,
+		pauseOnMouseEnter: true,
 	},
 	pagination: {
 		el: '.swiper-pagination',
@@ -23,6 +26,7 @@ const swiperOptions = {
 
 const projects = [
 	{
+		shortLabel: "01 EPads (PPRA)",
 		image: "assets/imgs/projects/epads.svg",
 		title: "EPads — National E-Procurement Platform (PPRA)",
 		description:
@@ -33,6 +37,7 @@ const projects = [
 		impact: "60–80% reduction in SQL query execution time",
 	},
 	{
+		shortLabel: "02 CPQ Solution",
 		image: "assets/imgs/projects/cpq.svg",
 		title: "CPQ Solution — Configure, Price, Quote",
 		description:
@@ -43,6 +48,7 @@ const projects = [
 		impact: "Faster releases & streamlined enterprise quoting",
 	},
 	{
+		shortLabel: "03 DEMS",
 		image: "assets/imgs/projects/dems.svg",
 		title: "DEMS — Defence Recruitment System",
 		description:
@@ -53,6 +59,7 @@ const projects = [
 		impact: "End-to-end digital recruitment workflow",
 	},
 	{
+		shortLabel: "04 OAS",
 		image: "assets/imgs/projects/oas.svg",
 		title: "OAS — Office Automation System",
 		description:
@@ -63,6 +70,7 @@ const projects = [
 		impact: "Streamlined inter-departmental document routing",
 	},
 	{
+		shortLabel: "05 Excise & Tax",
 		image: "assets/imgs/projects/excise.svg",
 		title: "Excise & Taxation Management System",
 		description:
@@ -75,6 +83,14 @@ const projects = [
 ]
 
 export default function Projects2() {
+	const swiperRef = useRef<SwiperType | null>(null)
+	const [activeIdx, setActiveIdx] = useState(0)
+
+	const handleTabClick = (idx: number) => {
+		setActiveIdx(idx)
+		swiperRef.current?.slideToLoop(idx)
+	}
+
 	return (
 		<>
 			<div id="projects" className="section-projects-2 pt-5">
@@ -82,19 +98,47 @@ export default function Projects2() {
 					<div className="rounded-3 border border-1 position-relative overflow-hidden">
 						<div className="box-linear-animation position-relative z-1">
 							<div className="p-lg-8 p-md-6 p-3 position-relative z-1">
-								<div className="d-flex align-items-center">
-									<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
-										<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
-									</svg>
-									<span className="text-linear-4 d-flex align-items-center"> Key Projects </span>
+								<div className="d-flex flex-wrap align-items-center justify-content-between gap-3">
+									<div>
+										<div className="d-flex align-items-center">
+											<svg className="text-primary-2 me-2" xmlns="http://www.w3.org/2000/svg" width={5} height={6} viewBox="0 0 5 6" fill="none">
+												<circle cx="2.5" cy={3} r="2.5" fill="#A8FF53" />
+											</svg>
+											<span className="text-linear-4 d-flex align-items-center"> Key Projects </span>
+										</div>
+										<h3 className="mb-0">Systems &amp; Platforms Delivered</h3>
+									</div>
+									<div className="d-flex flex-wrap gap-2">
+										{projects.map((proj, idx) => (
+											<button
+												key={proj.shortLabel}
+												type="button"
+												onClick={() => handleTabClick(idx)}
+												className={`interactive-tab-btn btn btn-sm border border-1 rounded-2 px-3 py-1 fs-7 font-monospace bg-3 ${
+													activeIdx === idx ? 'active text-primary-2' : 'text-300'
+												}`}
+											>
+												{proj.shortLabel}
+											</button>
+										))}
+									</div>
 								</div>
-								<h3>Systems &amp; Platforms Delivered</h3>
+
 								<div className="position-relative">
-									<Swiper {...swiperOptions} className="swiper slider-two pb-3 position-relative">
+									<Swiper
+										{...swiperOptions}
+										onSwiper={(swiper) => {
+											swiperRef.current = swiper
+										}}
+										onSlideChange={(swiper) => {
+											setActiveIdx(swiper.realIndex)
+										}}
+										className="swiper slider-two pb-3 position-relative"
+									>
 										<div className="swiper-wrapper">
 											{projects.map((project, index) => (
 												<SwiperSlide key={index}>
-													<div className="p-lg-5 p-md-4 p-3 border border-1 mt-5 bg-3">
+													<div className="p-lg-5 p-md-4 p-3 border border-1 mt-5 bg-3 rounded-2">
 														<div className="row align-items-center">
 															<div className="col-lg-5">
 																<img className="w-100 rounded-2" src={project.image} alt={project.title} />

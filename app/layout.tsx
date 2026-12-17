@@ -6,6 +6,7 @@ import "@/public/assets/css/vendors/carouselTicker.css";
 import "@/public/assets/css/vendors/magnific-popup.css";
 import "@/public/assets/fonts/remixicon/remixicon.css";
 import "@/public/assets/css/main.css";
+import "@/app/global.css";
 
 const urbanist = Urbanist({
     weight: ["300", "400", "500", "600", "700"],
